@@ -1,0 +1,27 @@
+{
+  "first_name": "حسین",
+  "last_name": "حیدری",
+  "gender": "male",
+  "current_term": 4,
+  "is_last_term": true,
+  "diploma_type": "technical_software",
+  "days_per_week": 4,
+  "max_units": 18,
+  "earliest_time": "08:00",
+  "latest_time": "17:00",
+  "max_gap_minutes": 30,
+  "max_general_courses": 2,
+  "remaining_courses": [
+    "5990114704", 
+    "5990156372",
+    "5990181263",
+    "5990181258",
+    "5990155491",
+    "5990181265",
+    "5990130423",
+    "5990102228"
+  ],
+  "failed_courses": [],
+  "required_courses": [],
+  "difficulty_overrides": {}
+}

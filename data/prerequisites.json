@@ -1,0 +1,120 @@
+
+{
+  "schema_version": "1.0.0",
+  "relations": [
+    {
+      "course_code": "5990181259",
+      "prerequisites": [
+        {
+          "course_code": "5990111667",
+          "condition": "passed"
+        }
+      ],
+      "corequisites": []
+    },
+    {
+      "course_code": "5990102228",
+      "prerequisites": [
+        {
+          "course_code": "5990134775",
+          "condition": "passed"
+        }
+      ],
+      "corequisites": []
+    },
+    {
+      "course_code": "5990181263",
+      "prerequisites": [
+        {
+          "course_code": "5990181259",
+          "condition": "passed"
+        }
+      ],
+      "corequisites": []
+    },
+    {
+      "course_code": "5990111675",
+      "prerequisites": [
+        {
+          "course_code": "5990138014",
+          "condition": "passed"
+        }
+      ],
+      "corequisites": []
+    },
+    {
+      "course_code": "5990101495",
+      "prerequisites": [
+        {
+          "course_code": "5990114001",
+          "condition": "passed"
+        }
+      ],
+      "corequisites": []
+    },
+    {
+      "course_code": "5990132559",
+      "prerequisites": [
+        {
+          "course_code": "5990111667",
+          "condition": "passed"
+        }
+      ],
+      "corequisites": []
+    },
+    {
+      "course_code": "5990181265",
+      "prerequisites": [
+        {
+          "course_code": "5990147736",
+          "condition": "passed"
+        }
+      ],
+      "corequisites": []
+    },
+    {
+      "course_code": "5990159901",
+      "prerequisites": [
+        {
+          "course_code": "5990145174",
+          "condition": "passed"
+        }
+      ],
+      "corequisites": []
+    },
+    {
+      "course_code": "5990181277",
+      "prerequisites": [
+        {
+          "course_code": "5990181259",
+          "condition": "passed"
+        }
+      ],
+      "corequisites": []
+    },
+    {
+      "course_code": "5990108189",
+      "prerequisites": [
+        {
+          "course_code": "5990145174",
+          "condition": "passed"
+        }
+      ],
+      "corequisites": []
+    },
+    {
+      "course_code": "5990181288",
+      "prerequisites": [
+        {
+          "course_code": "5990111667",
+          "condition": "passed"
+        },
+        {
+          "course_code": "5990145174",
+          "condition": "passed"
+        }
+      ],
+      "corequisites": []
+    }
+  ]
+}

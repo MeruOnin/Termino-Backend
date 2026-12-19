@@ -1,0 +1,4714 @@
+{
+  "schema_version": "1.0.0",
+  "semester": 4051,
+  "semester_label": "Historical source semester",
+  "week": {
+    "first_day": "saturday",
+    "days": {
+      "0": "saturday",
+      "1": "sunday",
+      "2": "monday",
+      "3": "tuesday",
+      "4": "wednesday",
+      "5": "thursday",
+      "6": "friday"
+    }
+  },
+  "time_unit": "minutes_since_midnight",
+  "time_zone": "Asia/Tehran",
+  "data_freshness": "historical_snapshot",
+  "courses": [
+    {
+      "course_code": "5990102228",
+      "course_name": "آزمایشگاه سیستم عامل",
+      "theory_units": 0,
+      "practical_units": 1,
+      "total_units": 1,
+      "offerings": [
+        {
+          "offering_code": "3160401",
+          "instructor": "رامینا راشدیان",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 705,
+              "end": 795
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 11:45 تا 13:15",
+          "location": "مهارت و کارآفرینی-سایت 3 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 30,
+            "maximum": 30
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/05",
+            "start": 720,
+            "end": 780,
+            "raw": "1405/10/05 از 12:00 تا 13:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160400",
+          "instructor": "رامینا راشدیان",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 615,
+              "end": 705
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 10:15 تا 11:45",
+          "location": "مهارت و کارآفرینی-سایت 3 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 30,
+            "maximum": 30
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/05",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/05 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990181603",
+      "course_name": "آزمایشگاه نرم افزارهای اداری",
+      "theory_units": 0,
+      "practical_units": 1,
+      "total_units": 1,
+      "offerings": [
+        {
+          "offering_code": "3160421",
+          "instructor": "محسن زمانیان نجف آبادی",
+          "sessions": [
+            {
+              "day": 4,
+              "start": 930,
+              "end": 1020
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "چهارشنبه از 15:30 تا 17:00",
+          "location": "مهارت و کارآفرینی-سایت 5 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 25,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/09",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/09 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160420",
+          "instructor": "محسن زمانیان نجف آبادی",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 930,
+              "end": 1020
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "دوشنبه از 15:30 تا 17:00",
+          "location": "مهارت و کارآفرینی-سایت 2 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 25,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/07",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/07 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160419",
+          "instructor": "محسن زمانیان نجف آبادی",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 930,
+              "end": 1020
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 15:30 تا 17:00",
+          "location": "مهارت و کارآفرینی-سایت 5 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 25,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/05",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/05 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990103163",
+      "course_name": "آزمایشگاه نرم‌افزارهای گرافیکی",
+      "theory_units": 0,
+      "practical_units": 1,
+      "total_units": 1,
+      "offerings": [
+        {
+          "offering_code": "3160389",
+          "instructor": "اصغر امانی تهرانی",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 930,
+              "end": 1020
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "دوشنبه از 15:30 تا 17:00",
+          "location": "مهارت و کارآفرینی-سایت 1 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 11,
+            "maximum": 20
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/07",
+            "start": 930,
+            "end": 990,
+            "raw": "1405/10/07 از 15:30 تا 16:30",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160388",
+          "instructor": "اصغر امانی تهرانی",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "دوشنبه از 13:15 تا 14:45",
+          "location": "مهارت و کارآفرینی-سایت 1 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 16,
+            "maximum": 20
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/07",
+            "start": 810,
+            "end": 870,
+            "raw": "1405/10/07 از 13:30 تا 14:30",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160301",
+          "instructor": "فرشته یمینی نجف آبادی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 13:15 تا 14:45",
+          "location": "مهارت و کارآفرینی-سایت 4 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 16,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/08",
+            "start": 840,
+            "end": 960,
+            "raw": "1405/10/08 از 14:00 تا 16:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160300",
+          "instructor": "فرشته یمینی نجف آبادی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 690,
+              "end": 780
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 11:30 تا 13:00",
+          "location": "مهارت و کارآفرینی-سایت 4 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 20,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/08",
+            "start": 660,
+            "end": 780,
+            "raw": "1405/10/08 از 11:00 تا 13:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990101495",
+      "course_name": "آزمایشگاه پایگاه‌ داده‌ها",
+      "theory_units": 0,
+      "practical_units": 2,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160333",
+          "instructor": "ساره مردانی نجف آبادی",
+          "sessions": [
+            {
+              "day": 4,
+              "start": 795,
+              "end": 975
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "چهارشنبه از 13:15 تا 16:15",
+          "location": "مهارت و کارآفرینی-سایت 3 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 30,
+            "maximum": 30
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/09",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/09 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160331",
+          "instructor": "ساره مردانی نجف آبادی",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 570,
+              "end": 750
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "دوشنبه از 09:30 تا 12:30",
+          "location": "مهارت و کارآفرینی-سایت 3 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 30,
+            "maximum": 30
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/07",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/07 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "55033",
+      "course_name": "آشنایی با نصب و راه اندازی کامپیوتر (جبرانی)",
+      "theory_units": 2,
+      "practical_units": 1,
+      "total_units": 3,
+      "offerings": [
+        {
+          "offering_code": "3160461",
+          "instructor": "مهدی فرهانی",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 930,
+              "end": 1110
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 15:30 تا 18:30",
+          "location": "مهارت و کارآفرینی-کلاس 114 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 17,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/15",
+            "start": 510,
+            "end": 600,
+            "raw": "1405/10/15 از 08:30 تا 10:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990106471",
+      "course_name": "اصول و فنون و مذاکره",
+      "theory_units": 2,
+      "practical_units": 0,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160317",
+          "instructor": "اعظم فنائی نجف آبادی",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 930,
+              "end": 1020
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 15:30 تا 17:00",
+          "location": "مهارت و کارآفرینی-کلاس 202 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 28,
+            "maximum": 50
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/20",
+            "start": 510,
+            "end": 600,
+            "raw": "1405/10/20 از 08:30 تا 10:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160316",
+          "instructor": "اعظم فنائی نجف آبادی",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 13:15 تا 14:45",
+          "location": "مهارت و کارآفرینی-کلاس 202 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 31,
+            "maximum": 50
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/20",
+            "start": 510,
+            "end": 600,
+            "raw": "1405/10/20 از 08:30 تا 10:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990108189",
+      "course_name": "امنیت شبکه",
+      "theory_units": 2,
+      "practical_units": 0,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3169405",
+          "instructor": "سعید نصری",
+          "sessions": [
+            {
+              "day": 1,
+              "start": 480,
+              "end": 570
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "یکشنبه از 08:00 تا 09:30",
+          "location": "مهارت و کارآفرینی-کلاس 210 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 30,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/13",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/13 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160404",
+          "instructor": "شکوه صادقی نجف آبادی",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 885,
+              "end": 975
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "دوشنبه از 14:45 تا 16:15",
+          "location": "مهارت و کارآفرینی-کلاس 114 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 30,
+            "maximum": 44
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/13",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/13 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990181288",
+      "course_name": "اینترنت اشیا",
+      "theory_units": 1,
+      "practical_units": 1,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160423",
+          "instructor": "محسن زمانیان نجف آبادی",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 795,
+              "end": 975
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 13:15 تا 16:15",
+          "location": "اندیشه-کلاس 8 گروه مدیریت-ساختمان اندیشه",
+          "capacity": {
+            "enrolled": 30,
+            "maximum": 50
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/20",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/20 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160422",
+          "instructor": "آیه موری بختیاری",
+          "sessions": [
+            {
+              "day": 1,
+              "start": 795,
+              "end": 975
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "یکشنبه از 13:15 تا 16:15",
+          "location": "اندیشه-کلاس 7 گروه مدیریت-ساختمان اندیشه",
+          "capacity": {
+            "enrolled": 30,
+            "maximum": 50
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/20",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/20 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990181265",
+      "course_name": "برنامه نویسی سخت افزار",
+      "theory_units": 1,
+      "practical_units": 1,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160452",
+          "instructor": "سعید نصری",
+          "sessions": [
+            {
+              "day": 1,
+              "start": 795,
+              "end": 975
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "یکشنبه از 13:15 تا 16:15",
+          "location": "مهارت و کارآفرینی-کلاس 210 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 15,
+            "maximum": 30
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/22",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/22 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160451",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [
+            {
+              "day": 1,
+              "start": 795,
+              "end": 975
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "یکشنبه از 13:15 تا 16:15",
+          "location": "مهارت و کارآفرینی-کلاس 202 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 15,
+            "maximum": 30
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/22",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/22 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990181259",
+      "course_name": "برنامه نویسی موبایل 1",
+      "theory_units": 1,
+      "practical_units": 1,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160424",
+          "instructor": "مهدی فرهانی",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 480,
+              "end": 615
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 08:00 تا 10:15",
+          "location": "مهارت و کارآفرینی-سایت 1 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 25,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/23",
+            "start": 510,
+            "end": 600,
+            "raw": "1405/10/23 از 08:30 تا 10:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990181263",
+      "course_name": "برنامه نویسی موبایل 2",
+      "theory_units": 1,
+      "practical_units": 1,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160455",
+          "instructor": "مهدی فرهانی",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 615,
+              "end": 795
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 10:15 تا 13:15",
+          "location": "مهارت و کارآفرینی-سایت 1 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 25,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/23",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/23 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990111667",
+      "course_name": "برنامه‌سازی پیشرفته",
+      "theory_units": 1,
+      "practical_units": 1,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160362",
+          "instructor": "آیه موری بختیاری",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 480,
+              "end": 660
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 08:00 تا 11:00",
+          "location": "مهارت و کارآفرینی-سایت 2 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/23",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/23 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160361",
+          "instructor": "آیه موری بختیاری",
+          "sessions": [
+            {
+              "day": 4,
+              "start": 480,
+              "end": 660
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "چهارشنبه از 08:00 تا 11:00",
+          "location": "مهارت و کارآفرینی-سایت 2 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/23",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/23 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160360",
+          "instructor": "آیه موری بختیاری",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 480,
+              "end": 660
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 08:00 تا 11:00",
+          "location": "مهارت و کارآفرینی-سایت 1 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 4,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/23",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/23 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160359",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 930,
+              "end": 1065
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 15:30 تا 17:45",
+          "location": "مهارت و کارآفرینی-سایت 5 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 9,
+            "maximum": 20
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/23",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/23 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160335",
+          "instructor": "شکوه صادقی نجف آبادی",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 660,
+              "end": 750
+            },
+            {
+              "day": 2,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "دوشنبه از 11:00 تا 12:30 دوشنبه از از 13:15 تا 14:45",
+          "location": "مهارت و کارآفرینی-سایت 5 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 6,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/23",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/23 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160334",
+          "instructor": "شکوه صادقی نجف آبادی",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 480,
+              "end": 660
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "دوشنبه از 08:00 تا 11:00",
+          "location": "مهارت و کارآفرینی-سایت 5 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 10,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/23",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/23 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990111675",
+      "course_name": "برنامه‌نویسی مبتنی بر وب",
+      "theory_units": 1,
+      "practical_units": 1,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160459",
+          "instructor": "امین دلیری",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 930,
+              "end": 1110
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 15:30 تا 18:30",
+          "location": "مهارت و کارآفرینی-سایت 1 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 25,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/21",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/21 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160458",
+          "instructor": "امین دلیری",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 795,
+              "end": 930
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 13:15 تا 15:30",
+          "location": "مهارت و کارآفرینی-سایت 2 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 25,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/21",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/21 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990181254",
+      "course_name": "بهداشت وصیانت از محیط زیست",
+      "theory_units": 2,
+      "practical_units": 0,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160307",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "closed",
+          "source_status": "بسته",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/19",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/19 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160306",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "closed",
+          "source_status": "بسته",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/19",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/19 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160305",
+          "instructor": "سیدمهرداد کاظمی شیخ شبانی",
+          "sessions": [
+            {
+              "day": 4,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "چهارشنبه از 13:15 تا 14:45",
+          "location": "اندیشه-کلاس 6 گروه مدیریت-ساختمان اندیشه",
+          "capacity": {
+            "enrolled": 25,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/19",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/19 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160304",
+          "instructor": "سیدمهرداد کاظمی شیخ شبانی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 13:15 تا 14:45",
+          "location": "مهارت و کارآفرینی-کلاس 210 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 22,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/19",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/19 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160303",
+          "instructor": "زهرا امینی",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 615,
+              "end": 705
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 10:15 تا 11:45",
+          "location": "اندیشه-کلاس 8 گروه مدیریت-ساختمان اندیشه",
+          "capacity": {
+            "enrolled": 35,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/19",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/19 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160302",
+          "instructor": "زهرا امینی",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 495,
+              "end": 585
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 08:15 تا 09:45",
+          "location": "اندیشه-کلاس 8 گروه مدیریت-ساختمان اندیشه",
+          "capacity": {
+            "enrolled": 29,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/19",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/19 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990171998",
+      "course_name": "تجزیه و تحلیل سیستم ها",
+      "theory_units": 2,
+      "practical_units": 0,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160332",
+          "instructor": "ساره مردانی نجف آبادی",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 780,
+              "end": 870
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "دوشنبه از 13:00 تا 14:30",
+          "location": "مهارت و کارآفرینی-کلاس 114 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 40,
+            "maximum": 44
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/17",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/17 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "99079",
+      "course_name": "تربیت بدنی",
+      "theory_units": 0.5,
+      "practical_units": 0.5,
+      "total_units": 1.0,
+      "offerings": [
+        {
+          "offering_code": "22",
+          "instructor": "کریم بهارلویی",
+          "sessions": [
+            {
+              "day": 4,
+              "start": 585,
+              "end": 675
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "چهارشنبه از 09:45 تا 11:15",
+          "location": "ورزشی پوریای ولی-سالن ورزشی پوریای ولی-سالن1-4",
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 10
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": "مرد",
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/09",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/09 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "21",
+          "instructor": "اعظم موسویان",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 690,
+              "end": 780
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 11:30 تا 13:00",
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 10
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": "زن",
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/09",
+            "start": 510,
+            "end": 600,
+            "raw": "1405/10/09 از 08:30 تا 10:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990130047",
+      "course_name": "ریاضی عمومی",
+      "theory_units": 3,
+      "practical_units": 0,
+      "total_units": 3,
+      "offerings": [
+        {
+          "offering_code": "3160412",
+          "instructor": "اعظم السادات کاظمی شیخ شبانی",
+          "sessions": [
+            {
+              "day": 1,
+              "start": 615,
+              "end": 750
+            },
+            {
+              "day": 1,
+              "start": 1140,
+              "end": 1200
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "یکشنبه از 10:15 تا 12:30 یکشنبه از از 19:00 تا 20:00",
+          "location": null,
+          "capacity": {
+            "enrolled": 12,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/14",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/14 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160411",
+          "instructor": "اعظم السادات کاظمی شیخ شبانی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 480,
+              "end": 615
+            },
+            {
+              "day": 3,
+              "start": 1080,
+              "end": 1140
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 08:00 تا 10:15 سه شنبه از از 18:00 تا 19:00",
+          "location": "مهندسی مواد-کلاس 208 دانشکده مواد",
+          "capacity": {
+            "enrolled": 13,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/14",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/14 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160410",
+          "instructor": "اعظم السادات کاظمی شیخ شبانی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 615,
+              "end": 750
+            },
+            {
+              "day": 3,
+              "start": 1140,
+              "end": 1200
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 10:15 تا 12:30 سه شنبه از از 19:00 تا 20:00",
+          "location": "مهندسی مواد-کلاس 208 دانشکده مواد",
+          "capacity": {
+            "enrolled": 15,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/14",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/14 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160409",
+          "instructor": "عبدالوهاب حسینی خیرآبادی",
+          "sessions": [
+            {
+              "day": 1,
+              "start": 480,
+              "end": 615
+            },
+            {
+              "day": 1,
+              "start": 1080,
+              "end": 1140
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "یکشنبه از 08:00 تا 10:15 یکشنبه از از 18:00 تا 19:00",
+          "location": null,
+          "capacity": {
+            "enrolled": 1,
+            "maximum": 5
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/14",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/14 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160408",
+          "instructor": "عبدالوهاب حسینی خیرآبادی",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 480,
+              "end": 615
+            },
+            {
+              "day": 0,
+              "start": 1080,
+              "end": 1140
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 08:00 تا 10:15 شنبه از از 18:00 تا 19:00",
+          "location": null,
+          "capacity": {
+            "enrolled": 14,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/14",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/14 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160407",
+          "instructor": "نفیسه صالحی نجف آبادی",
+          "sessions": [
+            {
+              "day": 4,
+              "start": 480,
+              "end": 615
+            },
+            {
+              "day": 4,
+              "start": 1080,
+              "end": 1140
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "چهارشنبه از 08:00 تا 10:15 چهارشنبه از از 18:00 تا 19:00",
+          "location": null,
+          "capacity": {
+            "enrolled": 8,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/14",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/14 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160406",
+          "instructor": "نفیسه صالحی نجف آبادی",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 480,
+              "end": 615
+            },
+            {
+              "day": 2,
+              "start": 1080,
+              "end": 1140
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "دوشنبه از 08:00 تا 10:15 دوشنبه از از 18:00 تا 19:00",
+          "location": null,
+          "capacity": {
+            "enrolled": 9,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/14",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/14 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "55001",
+      "course_name": "ریاضیات پایه(پیش نیاز دانشگاهی)",
+      "theory_units": 2,
+      "practical_units": 0,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160384",
+          "instructor": "سیده سودابه جعفری",
+          "sessions": [
+            {
+              "day": 4,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "چهارشنبه از 13:15 تا 14:45",
+          "location": null,
+          "capacity": {
+            "enrolled": 2,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/22",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/22 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160383",
+          "instructor": "سیده سودابه جعفری",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 495,
+              "end": 585
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 08:15 تا 09:45",
+          "location": null,
+          "capacity": {
+            "enrolled": 4,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/22",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/22 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160382",
+          "instructor": "سیده سودابه جعفری",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 585,
+              "end": 675
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 09:45 تا 11:15",
+          "location": null,
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/22",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/22 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160381",
+          "instructor": "اعظم السادات کاظمی شیخ شبانی",
+          "sessions": [
+            {
+              "day": 1,
+              "start": 795,
+              "end": 870
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "یکشنبه از 13:15 تا 14:30",
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/22",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/22 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160380",
+          "instructor": "اعظم السادات کاظمی شیخ شبانی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 13:15 تا 14:45",
+          "location": null,
+          "capacity": {
+            "enrolled": 4,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/22",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/22 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160379",
+          "instructor": "عبدالوهاب حسینی خیرآبادی",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 13:15 تا 14:45",
+          "location": null,
+          "capacity": {
+            "enrolled": 2,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/22",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/22 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160378",
+          "instructor": "عبدالوهاب حسینی خیرآبادی",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "دوشنبه از 13:15 تا 14:45",
+          "location": null,
+          "capacity": {
+            "enrolled": 4,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/22",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/22 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "55004",
+      "course_name": "زبان انگلیسی (پیش نیاز دانشگاهی)",
+      "theory_units": 2,
+      "practical_units": 0,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160373",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "closed",
+          "source_status": "بسته",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/15",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/15 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160372",
+          "instructor": "مریم جمشیدیان قلعه سفیدی",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 660,
+              "end": 750
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 11:00 تا 12:30",
+          "location": "اندیشه-کلاس 6 گروه مدیریت-ساختمان اندیشه",
+          "capacity": {
+            "enrolled": 1,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "مقطع[کاردانی ناپیوسته;کاردانی پیوسته]",
+          "exam": {
+            "date": "1405/10/15",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/15 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160371",
+          "instructor": "مریم جمشیدیان قلعه سفیدی",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 510,
+              "end": 600
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 08:30 تا 10:00",
+          "location": "اندیشه-کلاس 6 گروه مدیریت-ساختمان اندیشه",
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "مقطع[کاردانی ناپیوسته;کاردانی پیوسته]",
+          "exam": {
+            "date": "1405/10/15",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/15 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160370",
+          "instructor": "مهرالسادات شریعتی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 13:15 تا 14:45",
+          "location": "مهندسی مواد-کلاس 207 دانشکده مواد",
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "مقطع[کاردانی ناپیوسته;کاردانی پیوسته]",
+          "exam": {
+            "date": "1405/10/15",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/15 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160369",
+          "instructor": "هاجر بیدآبادیان",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 660,
+              "end": 750
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 11:00 تا 12:30",
+          "location": "مهندسی مواد-سالن ابوحامد غزالی طبقه همکف دانشکده مواد",
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "مقطع[کاردانی ناپیوسته;کاردانی پیوسته]",
+          "exam": {
+            "date": "1405/10/15",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/15 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160368",
+          "instructor": "هاجر بیدآبادیان",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 510,
+              "end": 600
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 08:30 تا 10:00",
+          "location": "مهندسی مواد-سالن ابوحامد غزالی طبقه همکف دانشکده مواد",
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "مقطع[کاردانی ناپیوسته;کاردانی پیوسته]",
+          "exam": {
+            "date": "1405/10/15",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/15 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "90180",
+      "course_name": "زبان خارجی",
+      "theory_units": 3,
+      "practical_units": 0,
+      "total_units": 3,
+      "offerings": [
+        {
+          "offering_code": "3160426",
+          "instructor": "مهرالسادات شریعتی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 615,
+              "end": 750
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 10:15 تا 12:30",
+          "location": "مهندسی مواد-کلاس 207 دانشکده مواد",
+          "capacity": {
+            "enrolled": 15,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "مقطع[کاردانی ناپیوسته;کاردانی پیوسته]",
+          "exam": {
+            "date": "1405/10/15",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/15 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160425",
+          "instructor": "مهرالسادات شریعتی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 480,
+              "end": 615
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 08:00 تا 10:15",
+          "location": "مهندسی مواد-کلاس 207 دانشکده مواد",
+          "capacity": {
+            "enrolled": 13,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "مقطع[کاردانی ناپیوسته;کاردانی پیوسته]",
+          "exam": {
+            "date": "1405/10/15",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/15 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160403",
+          "instructor": "هاجر بیدآبادیان",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 615,
+              "end": 750
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 10:15 تا 12:30",
+          "location": "مهندسی مواد-کلاس 208 دانشکده مواد",
+          "capacity": {
+            "enrolled": 6,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "مقطع[کاردانی ناپیوسته;کاردانی پیوسته]",
+          "exam": {
+            "date": "1405/10/15",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/15 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160402",
+          "instructor": "هاجر بیدآبادیان",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 480,
+              "end": 615
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 08:00 تا 10:15",
+          "location": "مهندسی مواد-کلاس 208 دانشکده مواد",
+          "capacity": {
+            "enrolled": 20,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "مقطع[کاردانی ناپیوسته;کاردانی پیوسته]",
+          "exam": {
+            "date": "1405/10/15",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/15 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990130423",
+      "course_name": "زبان‌ فنی‌",
+      "theory_units": 2,
+      "practical_units": 0,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160454",
+          "instructor": "احسان محمدی بهبهانی زاده",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 615,
+              "end": 705
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 10:15 تا 11:45",
+          "location": "اندیشه-کلاس 7 گروه مدیریت-ساختمان اندیشه",
+          "capacity": {
+            "enrolled": 40,
+            "maximum": 50
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/12",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/12 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160453",
+          "instructor": "احسان محمدی بهبهانی زاده",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 495,
+              "end": 585
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 08:15 تا 09:45",
+          "location": "اندیشه-کلاس 7 گروه مدیریت-ساختمان اندیشه",
+          "capacity": {
+            "enrolled": 44,
+            "maximum": 50
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/12",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/12 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990132559",
+      "course_name": "ساختمان‌داده‌ها",
+      "theory_units": 3,
+      "practical_units": 0,
+      "total_units": 3,
+      "offerings": [
+        {
+          "offering_code": "3160356",
+          "instructor": "الهام شریف نجف آبادی",
+          "sessions": [
+            {
+              "day": 4,
+              "start": 615,
+              "end": 750
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "چهارشنبه از 10:15 تا 12:30",
+          "location": "مهارت و کارآفرینی-کلاس 202 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 40,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/19",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/19 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160355",
+          "instructor": "الهام شریف نجف آبادی",
+          "sessions": [
+            {
+              "day": 4,
+              "start": 480,
+              "end": 615
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "چهارشنبه از 08:00 تا 10:15",
+          "location": "مهارت و کارآفرینی-کلاس 202 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 40,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/19",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/19 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160354",
+          "instructor": "الهام شریف نجف آبادی",
+          "sessions": [
+            {
+              "day": 1,
+              "start": 600,
+              "end": 735
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "یکشنبه از 10:00 تا 12:15",
+          "location": "مهارت و کارآفرینی-کلاس 201 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 40
+          },
+          "status": "closed",
+          "source_status": "بسته",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/19",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/19 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990134775",
+      "course_name": "سیستم عامل",
+      "theory_units": 2,
+      "practical_units": 0,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160353",
+          "instructor": "الهام شریف نجف آبادی",
+          "sessions": [
+            {
+              "day": 1,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "یکشنبه از 13:15 تا 14:45",
+          "location": "مهارت و کارآفرینی-کلاس 201 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 40
+          },
+          "status": "closed",
+          "source_status": "بسته",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/12",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/12 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160352",
+          "instructor": "الهام شریف نجف آبادی",
+          "sessions": [
+            {
+              "day": 1,
+              "start": 510,
+              "end": 600
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "یکشنبه از 08:30 تا 10:00",
+          "location": "مهارت و کارآفرینی-کلاس 201 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 40
+          },
+          "status": "closed",
+          "source_status": "بسته",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/12",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/12 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160351",
+          "instructor": "الهام شریف نجف آبادی",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 510,
+              "end": 600
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 08:30 تا 10:00",
+          "location": "مهارت و کارآفرینی-کلاس 202 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 5,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/12",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/12 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990138014",
+      "course_name": "طراحی وب",
+      "theory_units": 1,
+      "practical_units": 1,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160327",
+          "instructor": "مینا محمدی دشتی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 480,
+              "end": 660
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 08:00 تا 11:00",
+          "location": "مهارت و کارآفرینی-سایت 5 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 24,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/21",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/21 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160326",
+          "instructor": "مینا محمدی دشتی",
+          "sessions": [
+            {
+              "day": 1,
+              "start": 660,
+              "end": 750
+            },
+            {
+              "day": 1,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "یکشنبه از 11:00 تا 12:30 یکشنبه از از 13:15 تا 14:45",
+          "location": "مهارت و کارآفرینی-سایت 3 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 13,
+            "maximum": 30
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/21",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/21 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160325",
+          "instructor": "مینا محمدی دشتی",
+          "sessions": [
+            {
+              "day": 1,
+              "start": 480,
+              "end": 660
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "یکشنبه از 08:00 تا 11:00",
+          "location": "مهارت و کارآفرینی-سایت 5 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 4,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/21",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/21 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "55002",
+      "course_name": "فیزیک مکانیک (پیش نیاز دانشگاهی)",
+      "theory_units": 2,
+      "practical_units": 0,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160314",
+          "instructor": "سپیده عسکرزاده",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 495,
+              "end": 585
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 08:15 تا 09:45",
+          "location": "مهندسی کامپیوتر-کلاس 207 دانشکده کامپیوتر",
+          "capacity": {
+            "enrolled": 4,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "مقطع[کارشناسی پیوسته]",
+          "exam": {
+            "date": "1405/10/17",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/17 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160313",
+          "instructor": "روح اله کیمیائی فر",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 585,
+              "end": 675
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 09:45 تا 11:15",
+          "location": "مهندسی کامپیوتر-کلاس 201 دانشکده کامپیوتر",
+          "capacity": {
+            "enrolled": 8,
+            "maximum": 30
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/17",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/17 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160312",
+          "instructor": "رسول خیری",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 585,
+              "end": 675
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 09:45 تا 11:15",
+          "location": "مهندسی کامپیوتر-کلاس 301 دانشکده کامپیوتر",
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/17",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/17 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160311",
+          "instructor": "الهه صالحی دوست",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 585,
+              "end": 675
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 09:45 تا 11:15",
+          "location": "مهندسی کامپیوتر-کلاس 302 دانشکده کامپیوتر",
+          "capacity": {
+            "enrolled": 4,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/17",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/17 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160308",
+          "instructor": "الهه صالحی دوست",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 675,
+              "end": 765
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 11:15 تا 12:45",
+          "location": "مهندسی کامپیوتر-کلاس 302 دانشکده کامپیوتر",
+          "capacity": {
+            "enrolled": 1,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/17",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/17 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160310",
+          "instructor": "اکرم کبیری",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 495,
+              "end": 585
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 08:15 تا 09:45",
+          "location": "مهندسی کامپیوتر-کلاس 302 دانشکده کامپیوتر",
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/17",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/17 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160309",
+          "instructor": "الهه صالحی دوست",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 495,
+              "end": 585
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 08:15 تا 09:45",
+          "location": "مهندسی کامپیوتر-کلاس 301 دانشکده کامپیوتر",
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/17",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/17 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990181277",
+      "course_name": "مباحث ویژه در برنامه نویسی",
+      "theory_units": 1,
+      "practical_units": 1,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160457",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 795,
+              "end": 930
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 13:15 تا 15:30",
+          "location": "مهارت و کارآفرینی-کلاس 206 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 35
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/14",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/14 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160456",
+          "instructor": "مهدی فرهانی",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 795,
+              "end": 930
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 13:15 تا 15:30",
+          "location": "مهارت و کارآفرینی-کلاس 114 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 30,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/14",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/14 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "55113",
+      "course_name": "مبانی برنامه سازی و ویژوال بیسیک (جبرانی)",
+      "theory_units": 3,
+      "practical_units": 0,
+      "total_units": 3,
+      "offerings": [
+        {
+          "offering_code": "3160367",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 930,
+              "end": 1065
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 15:30 تا 17:45",
+          "location": "مهارت و کارآفرینی-کلاس 211 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/23",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/23 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160366",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [
+            {
+              "day": 4,
+              "start": 795,
+              "end": 930
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "چهارشنبه از 13:15 تا 15:30",
+          "location": "مهارت و کارآفرینی-کلاس 204 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 12,
+            "maximum": 30
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/23",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/23 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990181267",
+      "course_name": "مبانی ساختمان گسسته",
+      "theory_units": 2,
+      "practical_units": 0,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160340",
+          "instructor": "مهدی محمدی جوزدانی",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 930,
+              "end": 1020
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 15:30 تا 17:00",
+          "location": "مهارت و کارآفرینی-کلاس 106 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 19,
+            "maximum": 35
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/12",
+            "start": 510,
+            "end": 600,
+            "raw": "1405/10/12 از 08:30 تا 10:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160339",
+          "instructor": "مهدی محمدی جوزدانی",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 13:15 تا 14:45",
+          "location": "مهارت و کارآفرینی-کلاس 106 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 35,
+            "maximum": 35
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/12",
+            "start": 510,
+            "end": 600,
+            "raw": "1405/10/12 از 08:30 تا 10:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990145174",
+      "course_name": "مبانی شبکه‌های کامپیوتری",
+      "theory_units": 2,
+      "practical_units": 0,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160365",
+          "instructor": "آیه موری بختیاری",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 660,
+              "end": 750
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 11:00 تا 12:30",
+          "location": "مهارت و کارآفرینی-آتلیه عکاسی دانشکده مهارت",
+          "capacity": {
+            "enrolled": 1,
+            "maximum": 35
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/13",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/13 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160364",
+          "instructor": "آیه موری بختیاری",
+          "sessions": [
+            {
+              "day": 4,
+              "start": 660,
+              "end": 750
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "چهارشنبه از 11:00 تا 12:30",
+          "location": "مهارت و کارآفرینی-کلاس 103 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 2,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/13",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/13 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160363",
+          "instructor": "آیه موری بختیاری",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 660,
+              "end": 750
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 11:00 تا 12:30",
+          "location": "مهارت و کارآفرینی-آتلیه عکاسی دانشکده مهارت",
+          "capacity": {
+            "enrolled": 1,
+            "maximum": 40
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/13",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/13 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "55100",
+      "course_name": "مبانی کامپیوتر و کارگاه (جبرانی)",
+      "theory_units": 2,
+      "practical_units": 1,
+      "total_units": 3,
+      "offerings": [
+        {
+          "offering_code": "3160390",
+          "instructor": "نفیسه حمیدی",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 930,
+              "end": 1065
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "دوشنبه از 15:30 تا 17:45",
+          "location": "مهارت و کارآفرینی-آتلیه عکاسی دانشکده مهارت",
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 30
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/19",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/19 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160338",
+          "instructor": "مهدی محمدی جوزدانی",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 615,
+              "end": 750
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 10:15 تا 12:30",
+          "location": "مهارت و کارآفرینی-کلاس 207 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 30
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/19",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/19 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160337",
+          "instructor": "مهدی محمدی جوزدانی",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 480,
+              "end": 615
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 08:00 تا 10:15",
+          "location": "مهارت و کارآفرینی-کلاس 207 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 30
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/19",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/19 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990147736",
+      "course_name": "مدار منطقی",
+      "theory_units": 2,
+      "practical_units": 0,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160329",
+          "instructor": "مینا محمدی دشتی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 13:15 تا 14:45",
+          "location": "مهارت و کارآفرینی-کلاس 103 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 27,
+            "maximum": 50
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/22",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/22 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160328",
+          "instructor": "مینا محمدی دشتی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 660,
+              "end": 750
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 11:00 تا 12:30",
+          "location": "مهارت و کارآفرینی-کلاس 103 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 40,
+            "maximum": 50
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/22",
+            "start": 630,
+            "end": 720,
+            "raw": "1405/10/22 از 10:30 تا 12:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990181258",
+      "course_name": "نرم افزارهای توسعه موبایل",
+      "theory_units": 0,
+      "practical_units": 1,
+      "total_units": 1,
+      "offerings": [
+        {
+          "offering_code": "3160450",
+          "instructor": "امین دلیری",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 13:15 تا 14:45",
+          "location": null,
+          "capacity": {
+            "enrolled": 35,
+            "maximum": 35
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/05",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/05 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990155491",
+      "course_name": "هوش مصنوعی",
+      "theory_units": 1,
+      "practical_units": 1,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160460",
+          "instructor": "سمیرا روستائی کاکائی",
+          "sessions": [
+            {
+              "day": 5,
+              "start": 690,
+              "end": 870
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "پنج شنبه از 11:30 تا 14:30",
+          "location": "مهارت و کارآفرینی-کلاس 205 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 30,
+            "maximum": 30
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/24",
+            "start": 510,
+            "end": 600,
+            "raw": "1405/10/24 از 08:30 تا 10:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990114001",
+      "course_name": "پایگاه‌داده‌ها",
+      "theory_units": 2,
+      "practical_units": 0,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160330",
+          "instructor": "ساره مردانی نجف آبادی",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 480,
+              "end": 570
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "دوشنبه از 08:00 تا 09:30",
+          "location": "مهارت و کارآفرینی-کلاس 114 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 29,
+            "maximum": 44
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/24",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/24 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990114704",
+      "course_name": "پروژه",
+      "theory_units": 0,
+      "practical_units": 2,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160517",
+          "instructor": "محسن زمانیان نجف آبادی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160508",
+          "instructor": "نیما رجائیان",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160516",
+          "instructor": "مهدی فرهانی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160514",
+          "instructor": "شریفه السادات میرخلف",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160507",
+          "instructor": "رامینا راشدیان",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160515",
+          "instructor": "سمیه عرب نجف ابادی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160506",
+          "instructor": "الهام شریف نجف آبادی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160501",
+          "instructor": "سیدمحمدعلی زنجانی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160509",
+          "instructor": "ساره مردانی نجف آبادی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160510",
+          "instructor": "مینا محمدی دشتی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160512",
+          "instructor": "مژده پوروحید",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160505",
+          "instructor": "امین دلیری",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160502",
+          "instructor": "سعید نصری",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160511",
+          "instructor": "یعقوب صابری",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160503",
+          "instructor": "محمدرضا حبیب الهی نجف آبادی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160500",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160504",
+          "instructor": "شکوه صادقی نجف آبادی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 3,
+            "maximum": 3
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990181256",
+      "course_name": "کار راه شغلی",
+      "theory_units": 2,
+      "practical_units": 0,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160358",
+          "instructor": "اعظم فنائی نجف آبادی",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 930,
+              "end": 1020
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 15:30 تا 17:00",
+          "location": "مهارت و کارآفرینی-کلاس 202 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 45,
+            "maximum": 50
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/17",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/17 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160357",
+          "instructor": "اعظم فنائی نجف آبادی",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 795,
+              "end": 885
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 13:15 تا 14:45",
+          "location": "مهارت و کارآفرینی-کلاس 202 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 45,
+            "maximum": 50
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/17",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/17 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990156275",
+      "course_name": "کارآفرینی",
+      "theory_units": 1,
+      "practical_units": 1,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160324",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "closed",
+          "source_status": "بسته",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/01",
+            "start": 480,
+            "end": 600,
+            "raw": "1405/10/01 از 08:00 تا 10:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160323",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "closed",
+          "source_status": "بسته",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/01",
+            "start": 480,
+            "end": 600,
+            "raw": "1405/10/01 از 08:00 تا 10:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160322",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "closed",
+          "source_status": "بسته",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/01",
+            "start": 480,
+            "end": 600,
+            "raw": "1405/10/01 از 08:00 تا 10:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160321",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "closed",
+          "source_status": "بسته",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/01",
+            "start": 480,
+            "end": 600,
+            "raw": "1405/10/01 از 08:00 تا 10:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160320",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "closed",
+          "source_status": "بسته",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/01",
+            "start": 480,
+            "end": 600,
+            "raw": "1405/10/01 از 08:00 تا 10:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160319",
+          "instructor": "اعظم فنائی نجف آبادی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 930,
+              "end": 1065
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 15:30 تا 17:45",
+          "location": "اندیشه-کلاس 8 گروه مدیریت-ساختمان اندیشه",
+          "capacity": {
+            "enrolled": 15,
+            "maximum": 50
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/21",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/21 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160318",
+          "instructor": "اعظم فنائی نجف آبادی",
+          "sessions": [
+            {
+              "day": 3,
+              "start": 795,
+              "end": 930
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "سه شنبه از 13:15 تا 15:30",
+          "location": "اندیشه-کلاس 8 گروه مدیریت-ساختمان اندیشه",
+          "capacity": {
+            "enrolled": 11,
+            "maximum": 30
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/21",
+            "start": 930,
+            "end": 1020,
+            "raw": "1405/10/21 از 15:30 تا 17:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990156372",
+      "course_name": "کارآموزی",
+      "theory_units": 0,
+      "practical_units": 2,
+      "total_units": 2,
+      "offerings": [
+        {
+          "offering_code": "3160542",
+          "instructor": "محسن زمانیان نجف آبادی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 5
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160536",
+          "instructor": "یعقوب صابری",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 5
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160533",
+          "instructor": "نیما رجائیان",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 1,
+            "maximum": 5
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160539",
+          "instructor": "شریفه السادات میرخلف",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160541",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "closed",
+          "source_status": "بسته",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160531",
+          "instructor": "الهام شریف نجف آبادی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 5,
+            "maximum": 5
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160540",
+          "instructor": "سمیه عرب نجف ابادی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 0,
+            "maximum": 0
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160528",
+          "instructor": "محمدرضا حبیب الهی نجف آبادی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 5,
+            "maximum": 5
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160534",
+          "instructor": "ساره مردانی نجف آبادی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 5,
+            "maximum": 5
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160537",
+          "instructor": "مژده پوروحید",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 1,
+            "maximum": 5
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160535",
+          "instructor": "مینا محمدی دشتی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 5,
+            "maximum": 5
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160529",
+          "instructor": "شکوه صادقی نجف آبادی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 5,
+            "maximum": 5
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160530",
+          "instructor": "امین دلیری",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 6,
+            "maximum": 6
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160525",
+          "instructor": "محمدرضا فرقانی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 5,
+            "maximum": 10
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160532",
+          "instructor": "رامینا راشدیان",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 5,
+            "maximum": 5
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160526",
+          "instructor": "سیدمحمدعلی زنجانی",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 5,
+            "maximum": 5
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160527",
+          "instructor": "سعید نصری",
+          "sessions": [],
+          "schedule_status": "missing",
+          "raw_schedule": null,
+          "location": null,
+          "capacity": {
+            "enrolled": 5,
+            "maximum": 5
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": null,
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    },
+    {
+      "course_code": "5990159901",
+      "course_name": "کارگاه شبکه های کامپیوتری",
+      "theory_units": 0,
+      "practical_units": 1,
+      "total_units": 1,
+      "offerings": [
+        {
+          "offering_code": "3160418",
+          "instructor": "محسن زمانیان نجف آبادی",
+          "sessions": [
+            {
+              "day": 4,
+              "start": 795,
+              "end": 930
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "چهارشنبه از 13:15 تا 15:30",
+          "location": "مهارت و کارآفرینی-سایت 5 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 25,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/09",
+            "start": 810,
+            "end": 870,
+            "raw": "1405/10/09 از 13:30 تا 14:30",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160417",
+          "instructor": "محسن زمانیان نجف آبادی",
+          "sessions": [
+            {
+              "day": 2,
+              "start": 795,
+              "end": 930
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "دوشنبه از 13:15 تا 15:30",
+          "location": "مهارت و کارآفرینی-سایت 2 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 25,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/07",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/07 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        },
+        {
+          "offering_code": "3160416",
+          "instructor": "محسن زمانیان نجف آبادی",
+          "sessions": [
+            {
+              "day": 0,
+              "start": 795,
+              "end": 930
+            }
+          ],
+          "schedule_status": "parsed",
+          "raw_schedule": "شنبه از 13:15 تا 15:30",
+          "location": "مهارت و کارآفرینی-سایت 5 دانشکده مهارت",
+          "capacity": {
+            "enrolled": 25,
+            "maximum": 25
+          },
+          "status": "open",
+          "source_status": "باز",
+          "gender_restriction": null,
+          "eligibility": "-",
+          "exam": {
+            "date": "1405/10/05",
+            "start": 810,
+            "end": 900,
+            "raw": "1405/10/05 از 13:30 تا 15:00",
+            "status": "parsed"
+          },
+          "source": {
+            "faculty": "150 - نجف‌آباد(150)",
+            "department": "گروه آموزشی کامپیوتر و فناوری اطلاعات(3115030)"
+          }
+        }
+      ]
+    }
+  ]
+}
